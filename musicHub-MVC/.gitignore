@@ -1,0 +1,12 @@
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Arquivos gerados durante a compilação
+bin/
+obj/
+
+# Configurações locais das IDEs
+.vs/
+.vscode/
