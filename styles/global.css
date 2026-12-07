@@ -31,11 +31,7 @@
 }
 
 /*Header Logado*/
-<<<<<<< HEAD
 .header-logado
-=======
-header
->>>>>>> origin/feature-perfilDoArtista
 {
    background-color: black;
     display:flex;
@@ -46,10 +42,6 @@ header
     width: 100%;
 }
 
-<<<<<<< HEAD
-=======
-
->>>>>>> origin/feature-perfilDoArtista
 .navegacao
 {
     display: flex;
@@ -94,12 +86,9 @@ p {
 
 h1 {
     font-size: 2em;
-<<<<<<< HEAD
 }
 
 body:has(.header-logado) > section:first-of-type
 {
     padding-top: 57px;
-=======
->>>>>>> origin/feature-perfilDoArtista
 }
