@@ -85,7 +85,19 @@ p {
 }
 
 h1 {
-    font-size: 2em;
+    font-size: 50px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+h4 {
+    font-size: 12px;
 }
 
 body:has(.header-logado) > section:first-of-type

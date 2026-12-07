@@ -8,20 +8,20 @@
 
 body {
     background-image: url(../imgs/pagina\ explorar\ sem\ login.jpg);
-    color: #222222;
+    color: var(--texto);
     background-repeat: no-repeat;
     background-size: cover;
 }
 
 .cabecalho {
-    color: #FFFFFF;
+    color: var(--branco);
     text-align: end;
     padding: 30px;
     background-color: transparent;
 }
 
 .cabecalho h1 {
-    font-size: 50px; /* Defina aqui o tamanho desejado (ex: 36px, 48px, 64px) */
+     /* Defina aqui o tamanho desejado (ex: 36px, 48px, 64px) */
     margin-top: 120px;
     text-align: start;
     margin-left: 70px;
@@ -58,8 +58,7 @@ h4 {
 
 .lançamentos h2 {
     text-align: start;
-    color: #ffffff;
-    font-size: 30px;
+    color: var(--branco);
     margin-bottom: 16px;
 }
 
@@ -70,8 +69,7 @@ h4 {
 
 .navegar h2 {
     text-align: left;
-    color: #ffffff;
-    font-size: 30px;
+    color: var(--branco);
     margin-bottom: 20px;
 }
 
@@ -136,7 +134,7 @@ h4 {
 }
 
 .album h3 {
-    color: #ffffff;
+    color: var(--branco);
     font-size: 18px;
     margin-top: 5px;
     white-space: nowrap;
@@ -145,8 +143,7 @@ h4 {
 }
 
 .album h4 {
-    color: #b3b3b3;
-    font-size: 12px;
+    color: var(--cor-bordas);
     margin-top: 2px;
     white-space: nowrap;
     overflow: hidden;
@@ -160,8 +157,7 @@ h4 {
 
 .Artistas h2 {
     text-align: left;
-    color: #ffffff;
-    font-size: 30px;
+    color: var(--branco);
     margin-bottom: 16px;
 }
 
@@ -214,8 +210,7 @@ h4 {
 }
 
 .artista h3 {
-    color: #ffffff;
-    font-size: 18px;
+    color: var(--branco);
     margin-top: 5px;
     white-space: nowrap;
     overflow: hidden;
@@ -223,8 +218,7 @@ h4 {
 }
 
 .artista h4 {
-    color: #b3b3b3;
-    font-size: 12px;
+    color: var(--cor-bordas);
     margin-top: 2px;
     white-space: nowrap;
     overflow: hidden;
@@ -238,8 +232,7 @@ h4 {
 
 .Anos h2 {
     text-align: left;
-    color: #ffffff;
-    font-size: 30px;
+    color:  var(--branco);
     margin-bottom: 16px;
 }
  
@@ -279,8 +272,7 @@ h4 {
 
 .Alta h2 {
     text-align: left;
-    color: #ffffff;
-    font-size: 30px;
+    color: var(--branco);
     margin-bottom: 16px;
 }
  
@@ -340,7 +332,7 @@ h4 {
     right: 8px;
     width: 42px;
     height: 42px;
-    background-color: #5E92DB; /* Azul do botão */
+    background-color: var(--azul-claro); /* Azul do botão */
     color: #ffffff;
     border: none;
     border-radius: 50%;
@@ -370,6 +362,6 @@ h4 {
 
 /* Animação quando o cursor passa direto no botão */
 .btn-play:hover {
-    background-color: #1663CE;
+    background-color: var(--azul-escuro);
     transform: scale(1.08) !important;
 }
