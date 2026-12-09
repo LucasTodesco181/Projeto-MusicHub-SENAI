@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perfil do Artista | MusicHub</title>
+
+    <link rel="stylesheet" href="perfilDoArtista.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="pagina">
+
+        <!-- CABEÇALHO -->
+        <header class="navbar">
+
+            <div class="logo">
+                <i class="fa-solid fa-headphones"></i>
+                <span>MusicHub</span>
+            </div>
+
+            <nav class="menu">
+                <a href="#"><i class="fa-solid fa-house"></i></a>
+                <a href="#"><i class="fa-solid fa-compass"></i></a>
+            </nav>
+
+            <div class="pesquisa">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="O que você quer ouvir?">
+            </div>
+
+            <div class="acoes">
+                <button class="premium">PLANOS</button>
+                <i class="fa-regular fa-bell"></i>
+                <i class="fa-solid fa-gear"></i>
+            </div>
+
+        </header>
+
+        <!-- BANNER -->
+        <section class="banner">
+
+            <div class="banner-conteudo">
+
+          
+
+                <div class="capa-guitarra"></div>
+
+            </div>
+
+        </section>
+
+        <!-- PERFIL -->
+        <section class="perfil">
+
+            <div class="foto-perfil">
+                <img src="https://picsum.photos/seed/perfilmusichub/400/400" alt="Foto do artista">
+                <span class="online"></span>
+            </div>
+
+            <div class="informacoes">
+                <h1>Jão</h1>
+                <p>@laogazinho</p>
+            </div>
+
+        </section>
+
+        <!-- DETALHES -->
+        <section class="detalhes">
+
+            <p class="frase">Made in heaven</p>
+
+            <div class="estatisticas">
+
+                <div class="mini-card">
+                    <img src="https://picsum.photos/seed/favorita/150/150" alt="Playlist favorita">
+
+                    <div>
+                        <small>Playlist favorita</small>
+                        <strong>De coração</strong>
+                    </div>
+                </div>
+
+                <div class="mini-card">
+                    <div>
+                        <small>Tempo ouvido este mês</small>
+                        <strong>112.390 minutos</strong>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="redes">
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#"><i class="fa-brands fa-spotify"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+
+        </section>
+
+        <!-- RANKINGS -->
+        <section class="rankings">
+
+            <div class="ranking-card">
+                <h2>Top artistas do mês</h2>
+                <div class="ranking-list" id="topArtistas"></div>
+            </div>
+
+            <div class="ranking-card">
+                <h2>Top plays do mês</h2>
+                <div class="ranking-list" id="topMusicas"></div>
+            </div>
+
+        </section>
+
+        <!-- PLAYLISTS -->
+        <section class="secao">
+
+            <h2>Playlists criadas</h2>
+
+            <div class="carrossel" id="playlists"></div>
+
+        </section>
+
+        <!-- ARTISTAS FAVORITOS -->
+        <section class="secao">
+
+            <h2>Artistas favoritos</h2>
+
+            <div class="carrossel" id="artistas"></div>
+
+        </section>
+
+        <!-- ÁLBUNS FAVORITOS -->
+        <section class="secao">
+
+            <h2>Álbuns favoritos</h2>
+
+            <div class="carrossel albuns" id="albuns"></div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 MusicHub - Seu universo musical</p>
+        </footer>
+
+    </div>
+
+    <script src="perfilDoArtista.js"></script>
+
+</body>
+</html>
