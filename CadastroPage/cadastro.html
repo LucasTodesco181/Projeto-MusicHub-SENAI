@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MusicHub - Login</title>
+    <title>MusicHub - cadastro</title>
 
     <link rel="shortcut icon" href="../imgs/Logo.svg" type="image/x-icon">
 
@@ -16,9 +16,9 @@
             
     <main class="conteudo">
 
-        <div class="cadastro-cabecalho">
-                <img src="../imgs/Logo (1).svg" alt="Logo MusicHub">
+                <img src="../imgs/Logo (1).svg" alt class="logo">
 
+                <div class="cadastro-cabecalho">
                 <h1>Reviva a estética dos anos 2000</h1>
                 <p>Crie sua conta para entrar no ritmor</p>
             </div>
@@ -28,33 +28,69 @@
         
 
             <form>
-                <div class="campo">
-                    <label for="email">E-mail</label>
-                    <input required type="email" id="email" placeholder="email@alunosenai.com">
-                </div>
+               
+<div class="campos-grid">
 
-                <div class="campo">
-                    <label for="senha">Senha</label>
+    <!-- E-MAIL -->
+    <div class="campo">
+        <label for="email">Endereço de e-mail</label>
+        <input required type="email" id="email"
+        placeholder="nome@dominio.com">
+    </div>
+
+    <!-- NOME DE USUÁRIO -->
+    <div class="campo">
+        <label for="usuario">Nome de usuário</label>
+        <input required type="text" id="usuario">
+    </div>
+
+    <!-- CRIAR SENHA -->
+    <div class="campo">
+                    <label for="senha">Insira sua senha </label>
                     <div class="campo-senha">
-                        <input required type="password" id="senha" placeholder="************">
+                        <input required type="password" id="senha" placeholder="1234@">
                         <button type="button" id="mostrar-senha" class="botao-olho">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
                         </button>
                     </div>
                 </div>
 
-                <div class="campo">
-                    <label for="confirme-senha">Confirme sua senha</label>
-                    <div class="campo-ConfirmeSenha">
-                        <input required type="password" id="senha" placeholder="************">
+    <!-- DATA DE NASCIMENTO -->
+    <div class="campo">
+        <label for="nascimento">Data de nascimento</label>
+        <input required type="date" id="nascimento"
+        placeholder="00/00/0000">
+    </div>
+
+    <!-- CONFIRMAR SENHA -->
+  <div class="campo">
+                    <label for="senha">Confirme sua senha </label>
+                    <div class="campo-senha">
+                        <input required type="password" id="senha" placeholder="">
                         <button type="button" id="mostrar-senha" class="botao-olho">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
                         </button>
                     </div>
-
                 </div>
+
+    <!-- OPÇÃO DE ARTISTA -->
+    
+<div class="campo-artista">
+    <input type="checkbox" id="artista">
+
+    <label for="artista">
+        <strong>Ser um Artista</strong>
+        <span>
+            (Ativar essa opção permite ao usuário
+            publicar músicas, álbuns, singles e EPs)
+        </span>
+    </label>
+</div>
+
 
                 <button class="botao-avancar">Avançar</button>
+
+                
 
             </form>
         </section>

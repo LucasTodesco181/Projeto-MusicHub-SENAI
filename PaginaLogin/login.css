@@ -1,154 +1,219 @@
-body {
-    width: 100vw;
-  height: 100vh;
-  /*overflow: hidden;  Evita que apareçam barras de rolagem */
-  background-image: url(../imgs/Pagina\ de\ login.svg);
+/* MAIN */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.conteudo {
+
     background-size: cover;
 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
 
+/* ÁREA LOGIN */
+
+body {
+ background-image: url(../imgs/Pagina\ de\ login.svg);
+ background-repeat: no-repeat;
+ background-size: cover;
+
+}
+.login {
+  background: rgba(30, 65, 120, 0.45); 
+  backdrop-filter: blur(12px);
+
+  border-radius: 10px;
+
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+  width: 100%;
+  max-width: 400px;
+  padding: 32px 24px;
+  box-sizing: border-box;
+}
+
+/* CABEÇALHO DO LOGIN */
+
+.main {
+        display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+}
+.cadastro-cabecalho {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
 
 .logo {
     margin-top: 60px;
     width: 20%;
+}
+
+.cadastro-cabecalho h1 {
+    color: var(--branco);
+    text-align: center;
 
 }
 
-.titulos {
-    margin-bottom: 15px;
+.cadastro-cabecalho p {
+    color: var(--branco);
     text-align: center;
 }
 
-.titulo-grande {
-    
+/* FORMULÁRIO */
 
-    font-size: 35px;
-    color: var(--branco);
-}
-
-.titulo-pequeno {
-    font-size: 18px;
-    font-weight: 100;
-
-    color: var(--branco);
-
-    margin-top: 15px;
-}
-
-main {
+form {
     display: flex;
-    align-items: center;
     flex-direction: column;
-
-    gap: 40px;
+    gap: 20px;
 }
 
 /* CAMPOS */
 
 .campo {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+   color: rgba(255, 255, 255, 0.85); /* Texto branco para dar leitura */
+  font-family: sans-serif;
+  margin-bottom: 8px;
+  display: block;
 }
 
 input, 
-.botao-entrar,
+.botao-entrar
+{
+    width: 20%;
+    height: 50px;
+    gap: 20%;
+    border-radius: 10px;
+    
+}
+
 .botao-google,
 .botao-apple
 {
-    width: 100%;
     height: 50px;
-
-    
-
     border-radius: 10px;
+    padding: 0 15px;
+    
 }
 
 .campo label {
-
-    
-
     color: var(--branco);
-    font-size: 1em;
-    font-weight: 700;
 }
 
+
 .campo input {
-    border: none;
-    outline: none;
-
-    background-color: var(--preto);
-    color: var(--branco);
-
-    padding: 0 20px;
-
-    font-size: 1em;
+   width: 100%;
+  background-color: var(--preto);
+  color: var(--branco);
+  border-radius: 10px;
+  padding: 12px 16px;
+  box-sizing: border-box;
+  outline: none;
+   border: 0.5px solid var(--azul-escuro);
 }
 
 .campo input::placeholder {
-    color: var(--branco);
-    font-style: italic;
+   color: rgba(255, 255, 255, 0.4);
 }
+
+/* CAMPO SENHA */
 
 .campo-senha {
     position: relative;
-    
+}
+
+.campo-ConfirmeSenha {
+    position: relative;
 }
 
 .botao-olho {
     position: absolute;
-    
+
     right: 20px;
     top: 50%;
-
     transform: translateY(-50%);
-    
+
     background: transparent;
     border: none;
 
     cursor: pointer;
-
-    color: #00000050;
+    color: rgba(255, 255, 255, 0.4);
 }
 
-/* BOTAO ENTRAR  */
+/* BOTÃO ENTRAR */
 
-.botao-entrar {
-    
-    border: none;
-    background-color: var(--azul-escuro);
-    color: var(--branco);
-
-    font-size: 1.2em;
-    font-weight: 700;
-
-    text-transform: uppercase;
-    transition: 0.4s;
-    box-shadow: 0 4px 4px rgba(15, 17, 161, 0.25);
+.botao-avancar {
+   width: 100%;
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s;
+ 
 }
 
-
-.botao-entrar:hover {
-    cursor: pointer;
-    background-color: #1543db;
-
-    transform: translateY(-3px);
+.botao-avancar:hover {
+   background-color: (--azul-escuro)
+}
+.botao-cadastro {
+   width: 10%;
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s;
+ 
 }
 
+.botao-cadastro:hover {
+   background-color: (--azul-escuro)
+}
 /* BOTAO GOOGLE */
 
-.botao-google,
-.botao-apple
-{
+  .botao-google {
     border: none;
+
     background-color: var(--branco);
+
 
     font-size: 1.2em;
 
     display: flex;
+    align-items: center;
     justify-content: center;
 
+    gap: 20px;
+
+    transition: transform 0.2s;
+
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.botao-apple {
+    border: none;
+
+    background-color: var(--branco);
+
+
+    font-size: 1.2em;
+
+    display: flex;
     align-items: center;
+    justify-content: center;
 
     gap: 20px;
 
@@ -162,29 +227,14 @@ input,
     transform: translateY(-3px);
 }
 
+.botao-apple:hover {
+    cursor: pointer;
+    transform: translateY(-3px);
+}
+
 .botao-google img {
     width: 30px;
     height: 30px;
-}
-
-form {
-
-    display: flex;
-
-    flex-direction: column;
-    background: rgba(30, 65, 120, 0.45); 
-  backdrop-filter: blur(12px);
-
-
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-radius: 16px;
-
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
-
-  width: 30%;
-  padding: 32px 24px;
-
-  gap: 30px;
 }
 
 .botao-apple img {
@@ -192,45 +242,24 @@ form {
     height: 30px;
 }
 
+.botao-google:hover {
+    cursor: pointer;
+    transform: translateY(-3px);
+}
+
 .botao-apple:hover {
     cursor: pointer;
     transform: translateY(-3px);
 }
 
-.ou {
+p {
+    margin-top: 20px;
+   margin-bottom: 20px;
     color: var(--branco);
-    margin-top: 5px;
-    font-size: 1.8em;
-
-    margin-bottom: 20px;
 }
 
-
-.opcoes {
-    display: flex;
-    gap: 15px;
-
-    flex-direction: column;
-    align-items: center;
-}
-
-.iconesgoogleapple {
-    display: flex;
-    gap: 20px;
-    
-}
-
-.criar-conta {
-    display: flex;
-    gap: 8px;
-    color: var(--branco);
-
-    font-size: 1.2em;
-
-    align-items: center;
-}
-
-.criar-conta a {
-    color: var(--azul-claro);
-    font-size: 1.2em;
+.botao {
+display: flex;
+justify-content: center;
+gap: 20px;
 }
